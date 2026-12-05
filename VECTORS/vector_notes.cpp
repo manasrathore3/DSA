@@ -4,6 +4,7 @@
 using namespace std;
 int main(){
 
+
     // vector<int> vec={1,2,3};
     // vector<int> vec(5,0);      //empty but (size is 5) & (0 is idx value)
 
