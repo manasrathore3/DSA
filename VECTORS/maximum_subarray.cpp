@@ -21,10 +21,6 @@ int main(){
     }
 
 
-
-    //////////////
-
-
-    waaste 
+   
     return 0;
 }
