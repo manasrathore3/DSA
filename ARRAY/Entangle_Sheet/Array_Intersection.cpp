@@ -32,12 +32,7 @@ int main(){
     arr_intersection(arr1,arr2,sz_1,sz_2);
     cout<<endl;
 
-    for(int i=0;i<sz_1;i++){
-        cout<<arr1[i]<<" ";
-    }cout<<endl;
-    for(int i=0;i<sz_2;i++){
-        cout<<arr2[i]<<" ";
-    }
+    
     return 0;
 }
 
