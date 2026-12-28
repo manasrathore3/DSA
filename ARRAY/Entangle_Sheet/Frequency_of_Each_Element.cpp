@@ -17,6 +17,7 @@ int main(){
     //     }
 
     //     cout<<arr[i]<<" comes "<<count<<" times "<<endl;
+
     //     while(i<sz){
     //         if(arr[i+1]>str){
     //           str=arr[i+1];
