@@ -14,13 +14,11 @@ int main(){
             for(int k=start;k<=end;k++){
                 ans+=arr[k];
                 ans = max(ans,mx);
-            }
+            } 
             cout<<" ";
         }
         cout<<endl;
     }
-
-
    
     return 0;
 }
